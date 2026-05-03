@@ -3,7 +3,4 @@ execute store result score @n[distance=..1,type=item_display,tag=player_actor_ca
 scoreboard players operation @n[distance=..1,type=item_display,tag=player_actor_camera,tag=init] player.id = @s player.id
 
 
-scoreboard players operation #temp player.id = @s player.id
-execute at @n[type=mannequin,tag=player_actor,predicate=game:id/matching_player_id] run tp @n[distance=..32,type=item_display,tag=player_actor_camera,tag=init] ^ ^-4 ^6
-
 tag @n[distance=..1,type=item_display,tag=player_actor_camera,tag=init] remove init
